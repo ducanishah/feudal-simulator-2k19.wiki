@@ -10,3 +10,9 @@ https://photonstorm.github.io/phaser3-docs/
 
 https://labs.phaser.io/
 -Phaser 3 Examples
+
+https://bakudas.itch.io/generic-rpg-pack
+
+https://shikashiassets.itch.io/shikashis-fantasy-icons-pack
+
+-Free art!
